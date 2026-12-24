@@ -3,7 +3,6 @@
 
 **Play today. Live it tomorrow.**
 
-[Play the game](https://whatilearn706-netizen.github.io/GAME-I-THON/) · [Source code](https://github.com/whatilearn706-netizen/GAME-I-THON/tree/main)
 
 A browser-based, third-person campus adventure inspired by student life at Bosscoder School of Technology. The player experiences one day on campus, earns five passport stamps, and showcases their first robot at the Christmas Innovation Festival.
 
